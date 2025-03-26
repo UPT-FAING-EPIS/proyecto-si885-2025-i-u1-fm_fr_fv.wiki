@@ -11,7 +11,7 @@
 **Integrantes:**  
 - **Daleska Nicolle Fernandez Villanueva** (2021070308)  
 - **Andree Sebastian Flores Melendez** (2017057494)  
-- **Mario Antonio Flores Ramos** (20…)  
+- **Mario Antonio Flores Ramos** (2018000597)  
 
 **Tacna – Perú**  
 **2025**  
@@ -199,38 +199,3 @@ El producto es una aplicación que permite a los usuarios obtener información s
 - Desarrollo inicial enfocado en estudiantes y profesionales, luego ampliado a instituciones.
 
 ---
-
-## 9. Otros requerimientos del producto
-**a) Estándares legales**
-- Cumplimiento con la Ley de Protección de Datos Personales vigente en Perú (Ley N° 29733).
-- Uso responsable y legal de la información recolectada desde portales públicos.
-- Políticas claras de privacidad y términos de uso accesibles al usuario final.	
-
-**b) Estándares de comunicación**
-- Comunicación segura mediante el protocolo HTTPS.
-- Lenguaje sencillo, inclusivo y adaptado al público objetivo (estudiantes y profesionales de Ingeniería de Sistemas).
-
-**c) Estándares de cumplimiento de la plataforma**
-- Compatibilidad con navegadores modernos (Chrome, Firefox, Edge, Safari).
-- Diseño responsivo que se adapte correctamente a móviles, tabletas y computadoras.
-	
-**d) Estándares de calidad y seguridad**
-- Pruebas de funcionalidad, rendimiento y usabilidad realizadas antes de la publicación.
-- Protección contra ataques comunes como inyecciones SQL.
-- Almacenamiento seguro de cualquier dato sensible.
-- Actualizaciones periódicas para garantizar estabilidad y seguridad.
-
----
-
-CONCLUSIONES
-- El desarrollo de una aplicación para analizar la demanda laboral en Ingeniería de Sistemas permite a los estudiantes y profesionales conocer las tendencias del mercado, facilitando la toma de decisiones sobre su formación y empleabilidad
-- A través del análisis de datos actualizados, se identifican las tecnologías, habilidades y regiones con mayor demanda, lo que aporta valor tanto a los usuarios como a instituciones educativas
-- La herramienta propuesta no solo fortalece la orientación profesional, sino que también puede convertirse en un apoyo estratégico para la planificación académica y laboral.
-
----
-
-RECOMENDACIONES
-- Mantener la aplicación con actualizaciones constantes de datos para asegurar su vigencia y utilidad.
-- Expandir la cobertura a otras áreas de ingeniería para beneficiar a más estudiantes y egresados.
-- Evaluar la integración con plataformas educativas para brindar información personalizada según los cursos o especializaciones del usuario.
-- Promover el uso de la herramienta dentro de la universidad para apoyar la inserción laboral de sus estudiantes.
