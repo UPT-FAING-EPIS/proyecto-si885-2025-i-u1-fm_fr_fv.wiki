@@ -1,11 +1,5 @@
 
 
-![](Aspose.Words.63c071a7-2b82-433d-89d0-ba21e65edf0f.001.png)![](Aspose.Words.63c071a7-2b82-433d-89d0-ba21e65edf0f.002.png)
-
-
-
-![C:\Users\EPIS\Documents\upt.png](Aspose.Words.63c071a7-2b82-433d-89d0-ba21e65edf0f.003.png)
-
 **UNIVERSIDAD PRIVADA DE TACNA**
 
 **FACULTAD DE INGENIERÍA**
